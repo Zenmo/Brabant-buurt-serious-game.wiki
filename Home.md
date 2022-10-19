@@ -1,6 +1,4 @@
-# Brabant buurt model
-
-#Introduction
+# Introductie
 Deze Wiki omschrijft de het Brabant buurt model gemaakt door Zenmo Simulations en de TU/e in opdracht van Provincie Noord-Brabant.
 Daarnaast hebben de betrokken gemeentes ons geholpen met waardevolle feedback op vroege versies van de tool.
 
@@ -12,7 +10,7 @@ Het model combineert een ruimtelijke component met interactiviteit en technische
 Het model is nadrukkelijk bedoel voor onderzoek en inzicht naar verschillende systeemconfiguraties. Investeringsbeslissingen eisen een verdiepende slag met de netbeheerder en projectontwikkelaar.
 
 
-# Model set-up
-Het model is een 'agent-based' model in 
+# Gebruik
+Het model valt vrij te gebruiken. Voor vragen of opmerkingen mail naar naud@zenmo.com
 
 #User interface
